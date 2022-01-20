@@ -1,3 +1,12 @@
 Welcome to the SPAdes wiki!
 
 This information is mostly centered around different aspects of SPAdes codebase and intended for those who is going to adopt, extend and use SPAdes source code
+
+## SPAdes source code organization
+TBD
+
+## Typical tasks
+TBD
+
+## Useful subsystems and tools
+* [Time tracing](https://github.com/ablab/spades/wiki/Time-tracing)
