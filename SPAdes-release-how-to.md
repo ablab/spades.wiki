@@ -16,6 +16,14 @@
 docker pull ghcr.io/ablab/holy-build-box-x64:latest
 docker save ghcr.io/ablab/holy-build-box-x64:latest -o <image.tar>
 ```
+
+#### Compiling with docker
+- Compile SPAdes using docker by running:
+```
+docker run -u $(id -u):$(id -g) -t -i -v <path to SPAdes repository>/spades/ --rm ghcr.io/ablab/holy-build-box-x64 bash /spades/assembler/src/tools/spades_holybox_compile.sh
+``` 
+
+#### Compiling with udocker (for those who experience any troubles with docker)
 - Load the docker image using udocker (needs to be done only once):
 ```
 udocker load -i <image.tar>
