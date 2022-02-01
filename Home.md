@@ -9,4 +9,5 @@ TBD
 * [SPAdes release instructions](https://github.com/ablab/spades/wiki/SPAdes-release-how-to)
 
 ## Useful subsystems and tools
+* [TeamCity CI](https://github.com/ablab/spades/wiki/Testing-SPAdes-on-TeamCity)
 * [Time tracing](https://github.com/ablab/spades/wiki/Time-tracing)
