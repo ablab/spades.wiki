@@ -1,5 +1,7 @@
 SPAdes project, as well as many other software tools created in Center for Bioinformatics and Algorithmic Biotechnology, are tested on TeamCity continuous integration (CI) server, provided by the courtesy of JetBrains. 
 
+To learn more about TeamCity you may want to take a look at the [official documentation](https://www.jetbrains.com/help/teamcity/teamcity-documentation.html).
+
 ## TeamCity projects structure
 
 TeamCity server contains over 100 different SPAdes tests. For convenient navigation they are separated into different projects:
