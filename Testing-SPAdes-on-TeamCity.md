@@ -82,7 +82,7 @@ max_n50 1200
 ```
 
 ## Keeping tests up to date
-If the results of some appear to be modified by certain code changes, and these modifications are approved, tests need to be updated. All following commands must be run only on the cabcity server under the `teamcity` user.
+If the results of some test are modified by certain code changes, and these changes are approved, these tests need to be updated. All following commands must be run only on the CabCity server under the `teamcity` user.
 
 ### Updating checkpoint tests
 - Go to the respective folder containing etalon checkpoints (i.e. `/Nancy/teamcity/etalon_saves/SAVES_ECOLI_UCSD_L1`)
