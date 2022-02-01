@@ -10,3 +10,4 @@ TBD
 
 ## Useful subsystems and tools
 * [Time tracing](https://github.com/ablab/spades/wiki/Time-tracing)
+* [SPAdes release instructions](https://github.com/ablab/spades/wiki/SPAdes-release-how-to)
