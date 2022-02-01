@@ -14,7 +14,6 @@
 - Get a docker image (no need to do on the Chihua server):
 ```
 docker pull ghcr.io/ablab/holy-build-box-x64:latest
-docker save ghcr.io/ablab/holy-build-box-x64:latest -o <image.tar>
 ```
 
 #### Compiling with docker
@@ -26,6 +25,7 @@ docker run -u $(id -u):$(id -g) -t -i -v <path to SPAdes repository>/spades/ --r
 #### Compiling with udocker (for those who experience any troubles with docker)
 - Load the docker image using udocker (needs to be done only once):
 ```
+docker save ghcr.io/ablab/holy-build-box-x64:latest -o <image.tar>
 udocker load -i <image.tar>
 udocker create --name=ablab-buildbox ghcr.io/ablab/holy-build-box-x64
 ```
