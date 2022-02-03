@@ -11,3 +11,4 @@ TBD
 ## Useful subsystems and tools
 * [TeamCity CI](https://github.com/ablab/spades/wiki/Testing-SPAdes-on-TeamCity)
 * [Time tracing](https://github.com/ablab/spades/wiki/Time-tracing)
+* [Include analyzer](https://github.com/ablab/spades/wiki/Include-analyzer)
