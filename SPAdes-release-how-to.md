@@ -63,7 +63,6 @@ make -C build_spades package
 ./plasmidspades.py  --test
 ./rnaviralspades.py  --test
 ```
-- Check that binaries are statically linked (`file` command)
 
 ## Publishing the release
 Upload all 3 archives (source code, Linux and MacOS binaries) to the lab's web-site
