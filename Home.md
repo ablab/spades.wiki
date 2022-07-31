@@ -5,6 +5,9 @@ This information is mostly centered around different aspects of SPAdes codebase 
 ## SPAdes source code organization
 TBD
 
+## Useful SPAdes utilities
+* [SPAdes graph construction](https://github.com/ablab/spades/wiki/SPAdes-gbuilder)
+
 ## Typical tasks
 * [SPAdes release instructions](https://github.com/ablab/spades/wiki/SPAdes-release-how-to)
 
