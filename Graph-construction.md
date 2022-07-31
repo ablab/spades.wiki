@@ -1,4 +1,4 @@
-`spades-gbuilder` is a standalone tool for de Bruijn graph construction from the set of input sequences. The tool supports a variety of input and output format.
+`spades-gbuilder` is a standalone tool for de Bruijn graph construction from the set of input sequences. The tool supports a variety of input and output formats.
 
 ## Synopsis
 ```
