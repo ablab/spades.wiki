@@ -2,7 +2,7 @@
 
 ## Synopsis
 ```
-spades-gbuilder <dataset description (in YAML)> <output filename> [-k <value>] [-c] [-t <value>] [-tmpdir <dir>] [-b <value>] [-unitigs|-fastg|-gfa|-spades]
+spades-gbuilder <dataset (in YAML or FASTA)> <output filename> [-k <value>] [-c] [-t <value>] [-tmpdir <dir>] [-b <value>] [-unitigs|-fastg|-gfa|-spades]
 ```
 
 ### Mandatory arguments
