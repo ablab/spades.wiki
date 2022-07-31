@@ -6,7 +6,7 @@ This information is mostly centered around different aspects of SPAdes codebase 
 TBD
 
 ## Useful SPAdes utilities
-* [SPAdes graph construction](https://github.com/ablab/spades/wiki/SPAdes-gbuilder)
+* [SPAdes graph construction](https://github.com/ablab/spades/wiki/Graph-construction)
 
 ## Typical tasks
 * [SPAdes release instructions](https://github.com/ablab/spades/wiki/SPAdes-release-how-to)
