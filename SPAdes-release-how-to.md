@@ -3,7 +3,7 @@
 - Check if documentation should be updated
 - Set proper version in `VERSION`
 - List all new features and changes in `changelog.md`
-- UpdateLICENSE if needed
+- Update LICENSE if needed
 
 ## Creating SPAdes distributive
 ### Source code archive
