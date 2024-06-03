@@ -1,48 +1,19 @@
 ## Pre-release checks
-- Check whether all new options and changes are well documented in `assembler/README.md`, including links, dates and version.
-- Set proper version in `assembler/VERSION`
-- Set proper version in `src/cmake/pack.cmake`
-- List all new features and changes in `assembler/changelog.html`
-- Update assembler/LICENSE if needed
+- Check whether all new options and changes are well documented in `docs/running.md`, including links, dates and version.
+- Check if documentation should be updated
+- Set proper version in `VERSION`
+- List all new features and changes in `changelog.md`
+- UpdateLICENSE if needed
 
 ## Creating SPAdes distributive
 ### Source code archive
 - Make sure you repository is clear (`git clean -f`)
 - Run `./make-targz.sh`
 
-### Linux binaries
-- Get a docker image (no need to do on the Chihua server):
-```
-docker pull ghcr.io/ablab/holy-build-box-x64:latest
-```
-
-#### Compiling with docker
-- Compile SPAdes using docker by running:
-```
-docker run -u $(id -u):$(id -g) -t -i -v <path to SPAdes repository>/spades/ --rm ghcr.io/ablab/holy-build-box-x64 bash /spades/assembler/src/tools/spades_holybox_compile.sh
-``` 
-
-#### Compiling with udocker (for those who experience any troubles with docker)
-- Load the docker image using udocker (needs to be done only once):
-```
-docker save ghcr.io/ablab/holy-build-box-x64:latest -o <image.tar>
-udocker load -i <image.tar>
-udocker create --name=ablab-buildbox ghcr.io/ablab/holy-build-box-x64
-```
-- Compile SPAdes using udocker:
-```
-udocker run  --user=$(id -u) --volume=<path to SPAdes repository>:/spades --cpuset-cpus=8 buildbox bash /spades/assembler/src/tools/spades_holybox_compile.sh
-```
-- The resulting binaries will be located in `algorithmic-biology/assembler/build_spades`
-### MacOS binaries
-- MacOS binaries must be compiled with `gcc` to include `OpenMP`
-- Do not forget to set MacOS SDK and deployment versions to enable SPAdes launches on older MacOS version
-- Example for gcc 4.8 from macports:
-```
-spades_compile.sh -DCMAKE_C_COMPILER=gcc-mp-4.8 -DCMAKE_CXX_COMPILER=g++-mp-4.8 -DSPADES_STATIC_BUILD=1 -DCMAKE_OSX_DEPLOYMENT_TARGET=10.9
-make -C build_spades package
-```
-- The resulting binaries will be located in `algorithmic-biology/assembler/build_spades`
+### Binaries
+- Create tag, push it
+- The release snapshot pipeline should run
+- Wait until (draft) release is created
 
 ## Checking SPAdes distributive
 - Compile SPAdes with `./spades_compile.sh` (only for source code)
