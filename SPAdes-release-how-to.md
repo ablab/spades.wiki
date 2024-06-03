@@ -11,7 +11,7 @@
 - Run `./make-targz.sh`
 
 ### Binaries
-- Create tag vN.M.K, push it
+- Create tag `vN.M.K`, push it
 - The release snapshot pipeline should run
 - Create release branch `spades_N.M.K` from the tag
 - Wait until (draft) release is created
