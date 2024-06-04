@@ -25,7 +25,6 @@
 ./spades.py --test --sc
 ./spades.py --test --careful
 ./spades.py --test --iontorrent
-./truspades.py --test
 ./rnaspades.py --test
 ./plasmidspades.py --test
 ./metaspades.py --test
@@ -46,9 +45,6 @@
 - Add a twit on https://twitter.com/spadesassembler
 - Write a post on Facebook https://www.facebook.com/SPAdesAssembler
 
-### User mailing list
-- Download all user data from lab's web-site (ninja form #2)
-- Extract all emails for users who wrote us on support email since the last release using a special (available in the respective Google spreadsheet under SPAdes support account)
-- Add new users to mailgun 
+### User mailing list (optional)
 - Create an email in html format similar to `src/tools/mail_sender/message.html`
 - Run a mail-sending script using a private mailing API key
