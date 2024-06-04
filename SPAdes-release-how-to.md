@@ -4,6 +4,7 @@
 - Set proper version in `VERSION`
 - List all new features and changes in `changelog.md`
 - Update `LICENSE` if needed
+- Run `SPAdes release snapshot` pipeline manually on `master` branch to ensure snapshots will be built properly on tag
 
 ## Creating SPAdes distributive
 ### Source code archive
